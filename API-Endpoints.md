@@ -1,5 +1,3 @@
-# API Endpoints
-
 ## Базовый URL
 
 `/api`
